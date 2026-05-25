@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Kassa Food — Restaurant gastronomique à Bohicon, Bénin</title>
+<meta name="description" content="Cuisine caribéenne, africaine et européenne faite maison à Bohicon. Spécialités aux champignons cultivés à la ferme, bokits, plats véganes — ambiance familiale et chaleureuse." />
+<meta property="og:title" content="Kassa Food — Bohicon, Bénin" />
+<meta property="og:description" content="Saveurs caribéennes, africaines et européennes faites maison. Le meilleur que tu n'as jamais mangé." />
+<meta property="og:image" content="assets/food/riz-poulet-houndo.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['"Playfair Display"','serif'],
+          sans: ['Inter','system-ui','sans-serif']
+        },
+        colors: {
+          brand: { DEFAULT:'#5a2a82', foreground:'#fdfaff', glow:'#8a4ec0' },
+          gold: '#e0b341',
+          ink: '#231022',
+          paper: '#fdfaff',
+          muted: '#f3eaf7',
+          'muted-foreground':'#6b5870',
+          border: '#ece1f1'
+        },
+        boxShadow: {
+          brand: '0 20px 50px -20px rgba(90,42,130,0.45)'
+        },
+        backgroundImage: {
+          'gradient-brand': 'linear-gradient(135deg,#4a2270,#8a4ec0)'
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body{font-family:'Inter',system-ui,sans-serif;background:#fdfaff;color:#231022}
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;letter-spacing:-.02em}
+  .line-clamp-2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+</head>
+<body class="min-h-screen bg-paper text-ink">
+
+<!-- NAV -->
+<header class="absolute top-0 left-0 right-0 z-30">
+  <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+    <a href="#top" class="flex items-center gap-2 text-white">
+      <span class="grid h-10 w-10 place-items-center rounded-full border border-white/30 bg-white/10 backdrop-blur font-display text-lg font-bold">K</span>
+      <span class="font-display text-xl font-bold tracking-wide">Kassa <span class="text-gold">Food</span></span>
+    </a>
+    <div class="hidden gap-8 text-sm font-medium text-white/90 lg:flex">
+      <a href="#story" class="hover:text-gold">Notre histoire</a>
+      <a href="#signatures" class="hover:text-gold">Signatures</a>
+      <a href="#menu" class="hover:text-gold">Menu</a>
+      <a href="#ambiance" class="hover:text-gold">Ambiance</a>
+      <a href="#visit" class="hover:text-gold">Nous visiter</a>
+    </div>
+    <a href="tel:+22901443158035" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-ink hover:opacity-90 shadow-brand">
+      <i data-lucide="phone" class="h-4 w-4"></i> Réserver
+    </a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="top" class="relative isolate overflow-hidden">
+  <div class="absolute inset-0 -z-10 bg-gradient-brand"></div>
+  <div class="absolute inset-0 -z-10 opacity-25 mix-blend-overlay" style="background:url('assets/food/riz-poulet-houndo.jpg') center/cover"></div>
+  <div class="absolute inset-0 -z-10 bg-gradient-to-b from-black/30 via-transparent to-paper"></div>
+  <div class="mx-auto grid max-w-7xl gap-12 px-6 pb-28 pt-36 md:grid-cols-12 md:pb-36 md:pt-44">
+    <div class="md:col-span-7 text-white">
+      <span class="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-xs font-medium uppercase tracking-widest backdrop-blur">
+        <i data-lucide="sparkles" class="h-3.5 w-3.5 text-gold"></i> Restaurant & Cafétéria · Bohicon, Bénin
+      </span>
+      <h1 class="mt-6 font-display text-5xl font-bold leading-[1.02] md:text-7xl lg:text-[5.5rem]">
+        Un voyage de <span class="italic text-gold">saveurs</span>, fait maison.
+      </h1>
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
+        Cuisine caribéenne, africaine et européenne. Nos champignons sont cultivés dans notre ferme, nos bokits préparés sur commande, nos plats véganes cuisinés avec soin. Goûtez à la différence dans une ambiance familiale, chaleureuse et authentique.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#menu" class="inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-ink shadow-brand hover:opacity-90">
+          Découvrir le menu <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </a>
+        <a href="#visit" class="rounded-full border border-white/30 bg-white/10 px-7 py-3.5 text-sm font-semibold backdrop-blur hover:bg-white/20">Nous trouver</a>
+      </div>
+      <dl class="mt-12 grid max-w-lg grid-cols-3 gap-6 border-t border-white/20 pt-8">
+        <div><dt class="font-display text-2xl font-bold text-gold md:text-3xl">+5 ans</dt><dd class="mt-1 text-xs uppercase tracking-wider text-white/75">à Bohicon</dd></div>
+        <div><dt class="font-display text-2xl font-bold text-gold md:text-3xl">100%</dt><dd class="mt-1 text-xs uppercase tracking-wider text-white/75">fait maison</dd></div>
+        <div><dt class="font-display text-2xl font-bold text-gold md:text-3xl">3 cuisines</dt><dd class="mt-1 text-xs uppercase tracking-wider text-white/75">du monde</dd></div>
+      </dl>
+    </div>
+    <div class="relative md:col-span-5 hidden md:block">
+      <div class="absolute -inset-6 rounded-[2rem] bg-gold/25 blur-3xl"></div>
+      <img src="assets/food/riz-poulet-houndo.jpg" alt="Riz à la viande de Hounto" class="relative aspect-[4/5] w-full rounded-[2rem] object-cover shadow-brand ring-1 ring-white/20" />
+      <div class="absolute -bottom-6 -left-6 max-w-[200px] rounded-2xl bg-white/95 px-5 py-4 shadow-brand backdrop-blur">
+        <p class="font-display text-2xl font-bold text-brand leading-tight">Champignons</p>
+        <p class="mt-1 text-xs text-muted-foreground">Cultivés à la ferme, livrés chaque matin.</p>
+      </div>
+      <div class="absolute -top-4 -right-4 flex items-center gap-2 rounded-full bg-white/95 px-4 py-2 shadow-brand">
+        <div class="flex text-gold">★★★★★</div>
+        <span class="text-xs font-semibold">Adoré à Bohicon</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="border-y border-border bg-muted/50">
+  <div class="mx-auto grid max-w-7xl grid-cols-2 gap-y-4 px-6 py-6 sm:grid-cols-4 text-sm font-medium">
+    <div class="flex items-center justify-center gap-3"><i data-lucide="chef-hat" class="h-5 w-5 text-brand"></i>Cuisine maison</div>
+    <div class="flex items-center justify-center gap-3"><i data-lucide="leaf" class="h-5 w-5 text-brand"></i>Champignons de la ferme</div>
+    <div class="flex items-center justify-center gap-3"><i data-lucide="award" class="h-5 w-5 text-brand"></i>Recettes signature</div>
+    <div class="flex items-center justify-center gap-3"><i data-lucide="heart" class="h-5 w-5 text-brand"></i>Ambiance familiale</div>
+  </div>
+</div>
+
+<!-- STORY -->
+<section id="story" class="mx-auto max-w-7xl px-6 py-24 md:py-32">
+  <div class="grid items-center gap-16 md:grid-cols-2">
+    <div class="relative">
+      <img src="assets/food/chef.jpg" alt="Le chef" loading="lazy" class="aspect-[4/5] w-full rounded-3xl object-cover shadow-brand" />
+      <div class="absolute -bottom-8 -right-4 w-56 rounded-2xl bg-gradient-brand p-6 text-white shadow-brand sm:right-8">
+        <i data-lucide="quote" class="h-6 w-6 text-gold"></i>
+        <p class="mt-3 text-sm italic leading-relaxed">« Fait avec amour. Le meilleur que tu n'as jamais mangé. »</p>
+      </div>
+    </div>
+    <div>
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-brand">Notre histoire</p>
+      <h2 class="mt-4 font-display text-4xl font-bold leading-tight md:text-5xl">Trois cuisines, une même passion : <span class="text-brand italic">la maison</span>.</h2>
+      <p class="mt-6 text-base leading-relaxed text-muted-foreground">Kassa Food, c'est un restaurant et une cafétéria au cœur de Bohicon qui vous fait voyager à travers les <strong class="text-ink">saveurs caribéennes, africaines et européennes</strong>. Tous nos plats sont préparés sur place, chaque jour.</p>
+      <p class="mt-4 text-base leading-relaxed text-muted-foreground">Notre spécialité : <strong class="text-ink">les champignons</strong>, cultivés directement dans notre ferme. Bokits caribéens disponibles <em>sur commande</em>, et options véganes préparées avec soin.</p>
+      <div class="mt-10 grid gap-4 sm:grid-cols-2">
+        <div class="rounded-2xl border border-border bg-white p-5"><i data-lucide="utensils-crossed" class="h-6 w-6 text-brand"></i><h3 class="mt-3 font-semibold">Cuisine 100% maison</h3><p class="mt-1 text-sm text-muted-foreground">Préparée chaque jour à Bohicon.</p></div>
+        <div class="rounded-2xl border border-border bg-white p-5"><i data-lucide="leaf" class="h-6 w-6 text-brand"></i><h3 class="mt-3 font-semibold">Ferme de champignons</h3><p class="mt-1 text-sm text-muted-foreground">Fraîcheur cueillie le matin même.</p></div>
+        <div class="rounded-2xl border border-border bg-white p-5"><i data-lucide="sparkles" class="h-6 w-6 text-brand"></i><h3 class="mt-3 font-semibold">Bokits sur commande</h3><p class="mt-1 text-sm text-muted-foreground">Spécialité caribéenne signée Kassa.</p></div>
+        <div class="rounded-2xl border border-border bg-white p-5"><i data-lucide="heart" class="h-6 w-6 text-brand"></i><h3 class="mt-3 font-semibold">Options véganes</h3><p class="mt-1 text-sm text-muted-foreground">Pour tous les régimes, sans compromis.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURES -->
+<section id="signatures" class="bg-muted/40 py-24 md:py-32">
+  <div class="mx-auto max-w-7xl px-6">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-brand">Coups de cœur</p>
+      <h2 class="mt-3 font-display text-4xl font-bold md:text-5xl">Nos plats signatures</h2>
+      <p class="mt-4 text-muted-foreground">Trois assiettes qui résument l'esprit de la maison : générosité, fraîcheur et caractère.</p>
+    </div>
+    <div class="mt-14 grid gap-8 md:grid-cols-3" id="sig-grid"></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="mx-auto max-w-7xl px-6 py-24 md:py-32">
+  <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+    <div class="max-w-xl">
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-brand">La carte</p>
+      <h2 class="mt-3 font-display text-4xl font-bold md:text-5xl">Tout le menu, à votre table.</h2>
+    </div>
+    <p class="max-w-md text-muted-foreground">Du riz blanc aux pâtes aux champignons, du tilapia frit aux douceurs maison — il y en a pour tous les appétits.</p>
+  </div>
+  <div id="menu-cats" class="mt-16 space-y-20"></div>
+</section>
+
+<!-- OTHER -->
+<section class="bg-muted/40 py-20">
+  <div class="mx-auto max-w-7xl px-6">
+    <div class="mb-10">
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-brand">À la carte</p>
+      <h3 class="mt-2 font-display text-3xl font-bold md:text-4xl">Composez votre plat</h3>
+      <p class="mt-2 max-w-xl text-muted-foreground">Accompagnements, viandes, poissons et douceurs. À mixer selon votre humeur.</p>
+    </div>
+    <div id="other-grid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"></div>
+  </div>
+</section>
+
+<!-- AMBIANCE -->
+<section id="ambiance" class="relative isolate overflow-hidden py-32">
+  <div class="absolute inset-0 -z-10">
+    <img src="assets/food/ambiance.jpg" alt="Salle du restaurant" loading="lazy" class="h-full w-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/40"></div>
+  </div>
+  <div class="mx-auto max-w-7xl px-6 text-white">
+    <div class="max-w-xl">
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-gold">L'expérience</p>
+      <h2 class="mt-3 font-display text-4xl font-bold leading-tight md:text-5xl">Une parenthèse chaleureuse, comme à la maison.</h2>
+      <p class="mt-5 text-base leading-relaxed text-white/85">Bougies allumées, bois chaud, plantes vertes : Kassa Food est pensé pour les déjeuners en famille, les dîners entre amis, ou un simple moment pour soi.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="tel:+22901443158035" class="inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3 text-sm font-semibold text-ink hover:opacity-90"><i data-lucide="phone" class="h-4 w-4"></i> Réserver une table</a>
+        <a href="#visit" class="rounded-full border border-white/30 bg-white/10 px-7 py-3 text-sm font-semibold backdrop-blur hover:bg-white/20">Voir les horaires</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="mx-auto max-w-7xl px-6 py-24 md:py-32">
+  <div class="mx-auto max-w-2xl text-center">
+    <p class="text-sm font-semibold uppercase tracking-[0.25em] text-brand">Ils en parlent</p>
+    <h2 class="mt-3 font-display text-4xl font-bold md:text-5xl">Ce que disent nos clients</h2>
+  </div>
+  <div id="testi-grid" class="mt-14 grid gap-6 md:grid-cols-3"></div>
+</section>
+
+<!-- GALLERY -->
+<section class="bg-muted/40 py-24">
+  <div class="mx-auto max-w-7xl px-6">
+    <div class="mb-10">
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-brand">Galerie</p>
+      <h2 class="mt-3 font-display text-3xl font-bold md:text-4xl">Plat après plat.</h2>
+    </div>
+    <div id="gal-grid" class="grid grid-cols-2 gap-3 sm:grid-cols-4"></div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" class="mx-auto max-w-7xl px-6 py-24 md:py-32">
+  <div class="grid gap-8 lg:grid-cols-5">
+    <div class="lg:col-span-2 rounded-3xl bg-gradient-brand p-10 text-white shadow-brand">
+      <i data-lucide="clock" class="h-10 w-10 text-gold"></i>
+      <h2 class="mt-4 font-display text-3xl font-bold md:text-4xl">Horaires d'ouverture</h2>
+      <p class="mt-2 text-sm text-white/80">Ouvert 6 jours sur 7 · Service continu</p>
+      <ul id="hours" class="mt-8 divide-y divide-white/15"></ul>
+    </div>
+    <div class="lg:col-span-3 flex flex-col overflow-hidden rounded-3xl border border-border bg-white">
+      <div class="p-10">
+        <p class="text-sm font-semibold uppercase tracking-[0.25em] text-brand">Nous trouver</p>
+        <h2 class="mt-3 font-display text-3xl font-bold md:text-4xl">Venez nous voir à Bohicon</h2>
+        <p class="mt-3 max-w-lg text-muted-foreground">Goûtez à la différence dans une ambiance familiale. Réservation conseillée le week-end.</p>
+        <div class="mt-8 grid gap-5 sm:grid-cols-2">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand/10 text-brand"><i data-lucide="map-pin" class="h-5 w-5"></i></span><div><p class="text-sm font-semibold">Adresse</p><p class="text-sm text-muted-foreground">53CW+G32 Bohicon, Bénin</p></div></div>
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand/10 text-brand"><i data-lucide="phone" class="h-5 w-5"></i></span><div><p class="text-sm font-semibold">Téléphone</p><a href="tel:+22901443158035" class="text-sm text-muted-foreground hover:text-brand">+229 01 44 31 58 03</a></div></div>
+        </div>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="tel:+22901443158035" class="inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white hover:opacity-90"><i data-lucide="phone" class="h-4 w-4"></i> Appeler maintenant</a>
+          <a href="https://maps.google.com/?q=53CW%2BG32+Bohicon+Bénin" target="_blank" class="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-semibold hover:bg-muted"><i data-lucide="map-pin" class="h-4 w-4"></i> Itinéraire</a>
+        </div>
+      </div>
+      <iframe title="Carte" src="https://www.google.com/maps?q=53CW%2BG32+Bohicon+Bénin&output=embed" class="h-72 w-full border-t border-border" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-border bg-ink text-paper">
+  <div class="mx-auto grid max-w-7xl gap-10 px-6 py-16 md:grid-cols-4">
+    <div class="md:col-span-2">
+      <p class="font-display text-2xl font-bold">Kassa <span class="text-gold">Food</span></p>
+      <p class="mt-3 max-w-sm text-sm text-white/70">Restaurant — cafétéria à Bohicon. Saveurs caribéennes, africaines et européennes, faites maison avec amour.</p>
+      <div class="mt-5 flex gap-3">
+        <a href="#" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 hover:bg-brand"><i data-lucide="instagram" class="h-4 w-4"></i></a>
+        <a href="#" class="grid h-10 w-10 place-items-center rounded-full border border-white/20 hover:bg-brand"><i data-lucide="facebook" class="h-4 w-4"></i></a>
+      </div>
+    </div>
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-widest text-gold">Navigation</p>
+      <ul class="mt-4 space-y-2 text-sm text-white/80">
+        <li><a href="#story" class="hover:text-gold">Notre histoire</a></li>
+        <li><a href="#menu" class="hover:text-gold">Menu</a></li>
+        <li><a href="#ambiance" class="hover:text-gold">Ambiance</a></li>
+        <li><a href="#visit" class="hover:text-gold">Nous visiter</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-widest text-gold">Contact</p>
+      <ul class="mt-4 space-y-2 text-sm text-white/80">
+        <li>53CW+G32 Bohicon, Bénin</li>
+        <li><a href="tel:+22901443158035" class="hover:text-gold">+229 01 44 31 58 03</a></li>
+        <li>Lun. Fermé · Mar–Dim ouvert</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 py-5 text-center text-xs text-white/60">© <span id="yr"></span> Kassa Food · Fait avec amour à Bohicon.</div>
+</footer>
+
+<script>
+const signatures = [
+  { name:"Riz à la viande de Hounto", img:"assets/food/riz-poulet-houndo.jpg", desc:"Notre plat signature : riz parfumé et viande mijotée dans une sauce profonde aux champignons frais de notre ferme.", tag:"Signature" },
+  { name:"Bomiwo au poulet", img:"assets/food/bomiwo-poulet.jpg", desc:"Boulettes de maïs rouge moelleuses, poulet rôti aux épices, condiments frais hachés.", tag:"Spécialité" },
+  { name:"Akassa & Tilapia frit", img:"assets/food/tilapia-akassa.jpg", desc:"Tilapia entier croustillant, akassa fondant, sauce piment maison et oignons croquants.", tag:"Frais du jour" }
+];
+const menuCategories = [
+  { title:"Plats signatures", subtitle:"Les plats qui font notre réputation", items:[
+    {name:"Riz à la viande de Hounto",img:"assets/food/riz-poulet-houndo.jpg",desc:"Sauce maison aux champignons de la ferme."},
+    {name:"Bomiwo au poulet",img:"assets/food/bomiwo-poulet.jpg",desc:"Boulettes de maïs, poulet rôti, condiments."},
+    {name:"Amiwo poulet braisé",img:"assets/food/amiwo-poulet.jpg",desc:"Pâte rouge épicée, poulet braisé, sauce piment."},
+    {name:"Akassa pintade fumée",img:"assets/food/akassa-pintade.jpg",desc:"Akassa, cuisse de pintade fumée, oignons rouges."},
+    {name:"Télibo aux légumes",img:"assets/food/telibo-legumes.jpg",desc:"Pâte d'igname jaune, sauce verte aux légumes."},
+    {name:"Cassoulet maison",img:"assets/food/cassoulet.jpg",desc:"Mijoté crémeux aux haricots, viande et légumes."}
+  ]},
+  { title:"Riz & Viandes", subtitle:"Riz blancs, gras et accompagnements", items:[
+    {name:"Riz blanc, sauce & aileron",img:"assets/food/riz-aileron.jpg",desc:"Riz blanc, aileron de poulet, sauce caramélisée."},
+    {name:"Djèwo au poulet",img:"assets/food/djewo-poulet.jpg",desc:"Riz gras rouge, poulet rôti, piment frais."},
+    {name:"Djèwo à la viande",img:"assets/food/djewo-viande.jpg",desc:"Riz gras, viande de bœuf, oignons confits."},
+    {name:"Riz, poulet & sauce",img:"assets/food/riz-poulet-sauce.jpg",desc:"Riz blanc, aile de poulet, sauce tomate."},
+    {name:"Aileron de poulet",img:"assets/food/riz-aileron.jpg",desc:"Aileron poêlé, sauce maison."},
+    {name:"½ Poulet rôti",img:"assets/food/amiwo-poulet.jpg",desc:"Poulet rôti aux épices, à partager."}
+  ]},
+  { title:"Spaghettis & Champignons", subtitle:"Nos pâtes, sublimées par les champignons de la ferme", items:[
+    {name:"Spaghetti aux champignons",img:"assets/food/spaghetti-champignons.jpg",desc:"Pâtes torsadées, champignons frais, légumes croquants."},
+    {name:"Spaghetti champignons (premium)",img:"assets/food/spaghetti-champ2.jpg",desc:"Version généreuse, aubergines fondantes et copeaux fumés."},
+    {name:"Spaghetti œuf au plat",img:"assets/food/spaghetti-oeuf.jpg",desc:"Pâtes maison surmontées d'une omelette dorée."},
+    {name:"Composé du chef",img:"assets/food/compose-poulet.jpg",desc:"Couscous, spaghetti, frites, poulet et sauce tomate."},
+    {name:"Blanquette de bœuf",img:"assets/food/blanquette.jpg",desc:"Bœuf mijoté, légumes, sauce crémeuse et œuf mollet."},
+    {name:"Salade composée",img:"assets/food/salade.jpg",desc:"Crudités, frites, œufs, viande séchée."}
+  ]},
+  { title:"Douceurs", subtitle:"À la fin du repas, ou à toute heure", items:[
+    {name:"Lait caillé maison",img:"assets/food/lait-caille.jpg",desc:"« Le meilleur que tu n'as jamais mangé. » Fait avec amour."}
+  ]}
+];
+const otherItems = ["Pâté au poisson","Shawarma","Hounto frits (champignons)","Akassa","Piron","Pâte de maïs","Telibo","Pomme frite","Riz","Attiéké","Djèwo","Bomiwo","Mouton","Tilapia","Fromage","Kpanman","Amon"];
+const hours = [["Dimanche","15:00 – 22:30",false],["Lundi","Fermé",true],["Mardi","10:00 – 22:00",false],["Mercredi","10:00 – 22:00",false],["Jeudi","10:00 – 22:00",false],["Vendredi","10:00 – 23:30",false],["Samedi","10:00 – 23:30",false]];
+const testimonials = [
+  {name:"Aïcha D.",role:"Cliente fidèle",text:"Les meilleurs champignons de Bohicon, sans exagérer. L'akassa pintade est devenu mon rituel du vendredi soir."},
+  {name:"Mathieu K.",role:"Habitué du midi",text:"Ambiance familiale, accueil au top, des saveurs que je ne trouve nulle part ailleurs. Le lait caillé est divin."},
+  {name:"Carine A.",role:"Foodie",text:"Un vrai voyage : caribéen, africain, européen. La cuisine est maison, fraîche, généreuse. À tester absolument."}
+];
+const gallery = ["bomiwo-poulet.jpg","spaghetti-champignons.jpg","tilapia-akassa.jpg","amiwo-poulet.jpg","blanquette.jpg","akassa-pintade.jpg","telibo-legumes.jpg","djewo-poulet.jpg"];
+
+document.getElementById("sig-grid").innerHTML = signatures.map((s,i)=>`
+  <article class="group relative overflow-hidden rounded-3xl bg-white shadow-sm hover:shadow-brand transition ${i===1?'md:-translate-y-6':''}">
+    <div class="aspect-[4/5] overflow-hidden"><img src="${s.img}" alt="${s.name}" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy"></div>
+    <span class="absolute left-5 top-5 rounded-full bg-gold px-3 py-1 text-xs font-semibold text-ink">${s.tag}</span>
+    <div class="p-7"><h3 class="font-display text-2xl font-bold">${s.name}</h3><p class="mt-2 text-sm text-muted-foreground">${s.desc}</p></div>
+  </article>`).join("");
+
+document.getElementById("menu-cats").innerHTML = menuCategories.map(cat=>`
+  <div>
+    <div class="mb-8 flex items-end justify-between border-b border-border pb-5">
+      <div><h3 class="font-display text-2xl font-bold text-brand md:text-3xl">${cat.title}</h3><p class="mt-1 text-sm text-muted-foreground">${cat.subtitle}</p></div>
+      <span class="hidden text-xs font-semibold uppercase tracking-widest text-muted-foreground sm:block">${cat.items.length} plats</span>
+    </div>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      ${cat.items.map(it=>`
+        <article class="group flex gap-4 rounded-2xl border border-border bg-white p-3 hover:shadow-brand transition">
+          <div class="h-24 w-24 shrink-0 overflow-hidden rounded-xl"><img src="${it.img}" alt="${it.name}" class="h-full w-full object-cover transition duration-500 group-hover:scale-110" loading="lazy"></div>
+          <div class="min-w-0 flex-1 py-1"><h4 class="text-sm font-semibold leading-snug">${it.name}</h4><p class="mt-1 line-clamp-2 text-xs text-muted-foreground">${it.desc}</p></div>
+        </article>`).join("")}
+    </div>
+  </div>`).join("");
+
+document.getElementById("other-grid").innerHTML = otherItems.map(i=>`<div class="rounded-xl border border-border bg-white px-4 py-3 text-center text-sm font-medium hover:border-brand/40">${i}</div>`).join("");
+
+document.getElementById("testi-grid").innerHTML = testimonials.map(t=>`
+  <figure class="flex flex-col rounded-3xl border border-border bg-white p-8 hover:shadow-brand transition">
+    <div class="text-gold">★★★★★</div>
+    <blockquote class="mt-5 flex-1 text-base leading-relaxed text-ink/85">« ${t.text} »</blockquote>
+    <figcaption class="mt-6 border-t border-border pt-4"><p class="font-semibold">${t.name}</p><p class="text-xs text-muted-foreground">${t.role}</p></figcaption>
+  </figure>`).join("");
+
+document.getElementById("gal-grid").innerHTML = gallery.map((g,i)=>`
+  <div class="group overflow-hidden rounded-2xl ${i%5===0?'row-span-2 aspect-square sm:aspect-[3/4]':'aspect-square'}">
+    <img src="assets/food/${g}" alt="Plat ${i+1}" class="h-full w-full object-cover transition duration-700 group-hover:scale-110" loading="lazy">
+  </div>`).join("");
+
+document.getElementById("hours").innerHTML = hours.map(([d,t,c])=>`
+  <li class="flex items-center justify-between py-3 text-sm"><span class="font-medium">${d}</span><span class="${c?'text-gold font-semibold':'text-white/85'}">${t}</span></li>`).join("");
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+lucide.createIcons();
+</script>
+</body>
+</html>
